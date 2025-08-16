@@ -1,0 +1,129 @@
+1. Which is the BEST method to use for reducing radiation doses in a radiographic procedure?
+A. Shielding
+B. * Distance
+C. Time
+D. Time, distance, shielding
+
+2. Which layer of the radiographic film contains the photosensitive silver halide crystals?
+a. Base
+b. → Emulsion
+c. Supercoat
+d. Substratum
+
+3. Which law states that the radio sensitivity of tissues depends on their maturity and metabolism?
+A. Bioequivalence.
+B. * Bergonie and Tribondeau
+C. Conservation of matter
+D. Hormesis
+
+4. Which stage of processing is very important for archival quality?
+A. → Washing
+B. Transporting
+C. Drying
+D. Tempering
+
+5. In film-screen radiography, what is the purpose of the intensifying screens?
+a. To absorb X-rays directly
+b. * To amplify the X-ray signal
+c. To reduce scatter radiation
+d. To enhance image contrast
+
+6. This refers process of assigning a value to a dead pixel based on the recorded values of adjacent pixels:
+a. Fill factor
+b. * Interpolation
+c. Dynamic Range
+d. Annotation
+
+7. Which is TRUE for normal radiographic set up?
+A. Image sharpness increases as the distance (of the object from the film) increases
+B. Magnification depends on object size.
+C. * Longer FFD reduces magnification
+D. Shorter FFD reduces magnification.
+
+8. Which is /are the basis of radiation protection guidelines?
+I. Stochastic effects
+II. Deterministic
+III. Linear non-threshold dose response relationship
+IV. Non linear threshold dose relationship dose response relationship
+
+A. I, II, III and IV
+B. * I and III
+C. I and IV
+D. I, II and IV
+
+9. Erasure of the residual latent image is carried out by which of the following method?
+a. High pressure sodium lamp
+b. Fluorescent lamp
+c. * Both A & B
+d. Heating method
+
+10. Which has the ovaries as their reproductive organs?
+A. Man
+B. * Woman
+c. old man
+D. Boy
+
+11. Computed Radiography uses which of the following as an image receptor?
+a. * PSP
+b. Scintillator
+c. Silver Halides
+d. Flat Panel Detectors
+
+
+12. What is the GCF of 8:1 grid?
+a. 2
+b. 5
+c. 3
+d. * 4
+
+13.  What is the meaning of lead equivalence of lead apron?
+A. Provides same convenience of use like lead
+B. * Equal to stopping power of lead for x-ray
+C. Equal in cost to lead
+D. Equal in weight to lead
+
+14. Which will be MOST likely to be attracted to an anode?
+A. Alpha particle.
+B. Neutron
+C. Proton
+D. * Electron
+
+15. The following are parts of the film except:
+i. Supercoat
+ii. Adhesive layer
+iii. Reflective layer
+A. * 3 only
+B. 2 only
+C. 1 only
+D. All of the above
+
+16. Which of the following ingredients is not normally found in the emulsion?
+A. Silver Iodide
+B. Silver Halide
+C. Silver Bromide
+D. * Silver Nitrate
+
+17. In general, which of the following has the greatest contrast improvement factor?
+A. Focused grid
+B. * Crossed grids
+C. Moving grids
+D. Parallel grids
+
+18. Given a 50 KVp x-ray photon, the 100 KVp x-ray photon has a
+A. * higher frequency
+B. higher intensity of radioactivity
+C. longer wavelength
+D. higher velocity
+
+19. If SID is doubled, radiographic density is
+A. * reduced by one fourth
+B. reduced by one half
+C. not affected
+D. double
+
+
+20. An mAs control is used in
+A. Single knob adjustment of time and ma
+B. Automatic regulation of mA as kV is adjusted
+C. * Limit the tube loading of x-ray tube
+D. Automatic exposure control
