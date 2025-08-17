@@ -6,7 +6,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Fucking Study",
+  title: "Cram Core - You're lucky to have me!",
   description: "Flashcard quiz app for exam preparation",
 };
 
