@@ -8,7 +8,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { Label } from "@/components/ui/label";
-import { Upload, FileText, AlertCircle, Trash2 } from "lucide-react";
+import { Upload, FileText, AlertCircle, Trash2, Download } from "lucide-react";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 
 interface Question {
@@ -371,6 +371,21 @@ export default function FlashcardQuiz() {
                     options should start with A., B., C., D.
                   </p>
                   <p>• Mark correct answers with → or *</p>
+                </div>
+
+                <div className="bg-purple-900/30 border border-purple-500/50 rounded-lg p-4">
+                  <p className="text-sm text-gray-300 mb-3">
+                    Need an example? Download a sample file to see the correct
+                    format:
+                  </p>
+                  <a
+                    href="/sample-questions.txt"
+                    download="sample-questions.txt"
+                    className="inline-flex items-center gap-2 px-4 py-2 bg-purple-600 hover:bg-purple-700 text-white rounded-lg text-sm font-medium transition-colors"
+                  >
+                    <Download className="h-4 w-4" />
+                    Download Sample Questions
+                  </a>
                 </div>
 
                 <div className="border-2 border-dashed border-gray-600 rounded-lg p-8 text-center">
